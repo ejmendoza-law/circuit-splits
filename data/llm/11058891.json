@@ -1,0 +1,22 @@
+{
+ "criminal": false,
+ "status": "none",
+ "resolved_by": "",
+ "issue": "",
+ "provision": "",
+ "topic": "Other",
+ "sides": [],
+ "this_court": "does not decide",
+ "source": "majority",
+ "confidence": 0.9,
+ "quote": "Martinez and Brittain are in conflict.",
+ "cluster_id": 11058891,
+ "cite": "Reach Community Development v. United States Department of Homeland Security, No. 26-1575 (9th Cir. 2026)",
+ "court": "9th",
+ "date": "2026-11-10",
+ "url": "https://www.courtlistener.com/opinion/11058891/reach-community-development-v-united-states-department-of-homeland/",
+ "usage": {
+  "in": 1967,
+  "out": 313
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "criminal": null,
+ "status": "none",
+ "confidence": 1.0,
+ "no_passage": true,
+ "cluster_id": 11058948,
+ "cite": "United States v. Mashaq White, No. 22-2197 (3rd Cir. 2026)",
+ "court": "3d",
+ "date": "2026-11-10",
+ "url": "https://www.courtlistener.com/opinion/11058948/united-states-v-mashaq-white/",
+ "usage": {
+  "in": 0,
+  "out": 0
+ }
+}
