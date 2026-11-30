@@ -11154,6 +11154,21 @@
   }
  },
  {
+  "criminal": null,
+  "status": "none",
+  "confidence": 1.0,
+  "no_passage": true,
+  "cluster_id": 11070898,
+  "cite": "King v. Villegas, No. 23-1713 (9th Cir. 2026)",
+  "court": "9th",
+  "date": "2026-11-24",
+  "url": "https://www.courtlistener.com/opinion/11070898/king-v-villegas/",
+  "usage": {
+   "in": 0,
+   "out": 0
+  }
+ },
+ {
   "criminal": true,
   "status": "live",
   "resolved_by": "",
