@@ -17142,5 +17142,41 @@
   "key_sentence": "",
   "statutes": [],
   "circuits_mentioned": []
+ },
+ {
+  "cluster_id": 11425990,
+  "cite": "United States v. Renardo Turner, No. 25-13867 (11th Cir. 2026)",
+  "court": "11th",
+  "date": "2026-12-09",
+  "url": "https://www.courtlistener.com/opinion/11425990/united-states-v-renardo-turner/",
+  "is_split": false,
+  "score": 0,
+  "key_sentence": "",
+  "statutes": [],
+  "circuits_mentioned": []
+ },
+ {
+  "cluster_id": 11431717,
+  "cite": "United States v. Ashley, No. 25-40389 (5th Cir. 2026)",
+  "court": "5th",
+  "date": "2026-12-10",
+  "url": "https://www.courtlistener.com/opinion/11431717/united-states-v-ashley/",
+  "is_split": false,
+  "score": 0,
+  "key_sentence": "",
+  "statutes": [],
+  "circuits_mentioned": []
+ },
+ {
+  "cluster_id": 11432857,
+  "cite": "United States v. Alan Lagunas, No. 26-1179 (8th Cir. 2026)",
+  "court": "8th",
+  "date": "2026-12-11",
+  "url": "https://www.courtlistener.com/opinion/11432857/united-states-v-alan-lagunas/",
+  "is_split": false,
+  "score": 0,
+  "key_sentence": "",
+  "statutes": [],
+  "circuits_mentioned": []
  }
 ]
